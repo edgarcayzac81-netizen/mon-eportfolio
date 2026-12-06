@@ -54,7 +54,7 @@ const CONTENT = {
   { fr: "Analyse de phénomènes physique", en: "Analysis of physical phenomena" },
   { fr: "Méthodes numériques", en: "Numerical methods" },
   { fr: "Mesures expérimentales", en: "Experimental measurements" },
-  { fr: "Analyse de données", en: "Data analysis" }], link: "assets/Rapport du TP Extensiométrie.pdf", image: "assets/tp-extensio.jpg",
+  { fr: "Analyse de données", en: "Data analysis" }], link: "assets/Rapport du TP extensométrie.pdf", image: "assets/tp-extenso.jpeg",
       fr: { title: "TP Ressaut Extensiométrie", desc: "" } },
     { date: "2025-2026", tags: ["Python",
   { fr: "Thermodynamique", en: "Thermodynamics" },
