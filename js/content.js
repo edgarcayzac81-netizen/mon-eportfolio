@@ -55,7 +55,7 @@ const CONTENT = {
   { fr: "Méthodes numériques", en: "Numerical methods" },
   { fr: "Mesures expérimentales", en: "Experimental measurements" },
   { fr: "Analyse de données", en: "Data analysis" }], link: "assets/Rapport du TP extensométrie.pdf", image: "assets/Tp-extenso.png",
-      fr: { title: "TP Ressaut Extensiométrie", desc: "" } },
+      fr: { title: "TP Extensométrie", desc: "Deuxième TP de l'année, beaucoup plus encadré que le premier en terme des études à mener. Nous avons confronté la théorie de l'élasticité linéaire et différents modèles à la réalité de l'expérience, ce qui était très intéressant, et surtout un très bon exemple pour comprendre mieux le fonctionnement de l'élasticité d'un solide. Beaucoup de mesures ont été faites, pour s'assurer de la reproductibilité de celle-ci. À travers ce TP nous avons pu voir une réalité physique invisible, et débuter dans l'étude de matériaux soumis à des contraintes." }, en: { title: "Practical work in strain measurement", desc: "This was the second laboratory session of the year, with much more structured guidance regarding the studies to be conducted than the first. We compared the theory of linear elasticity—along with various models—against experimental reality; this was highly engaging and served as an excellent example for gaining a better understanding of how the elasticity of a solid functions. Numerous measurements were taken to ensure reproducibility. Through this session, we were able to observe an otherwise invisible physical reality and begin exploring how materials behave when subjected to stress." } },
     { date: "2025-2026", tags: ["Python",
   { fr: "Thermodynamique", en: "Thermodynamics" },
   { fr: "Méthodes numériques", en: "Numerical methods" },
